@@ -1,0 +1,11 @@
+com\example\demo\DemoApplication.class
+com\example\demo\entities\User.class
+com\example\demo\repositories\UserRepository.class
+com\example\demo\dtos\RegisterRequest.class
+com\example\demo\dtos\LoginRequest.class
+com\example\demo\entities\Task$TaskBuilder.class
+com\example\demo\services\UserService.class
+com\example\demo\security\SecurityConfig.class
+com\example\demo\entities\User$UserBuilder.class
+com\example\demo\entities\Task.class
+com\example\demo\security\JwtUtil.class
